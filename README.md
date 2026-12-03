@@ -11,12 +11,14 @@ Simulation-Optimization-Approach-Locomotive-Scheduling/
 ├── .gitignore
 │
 ├── analysis/
-│   └── preprocessing.ipynb
+│   ├── preprocessing.ipynb
+│   └── eda.ipynb
 │
 ├── src/
 │
 ├── data/
-│   └── raw/
+│   ├── raw/
+│   └── processed/
 │
 ├── results/
 │
